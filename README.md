@@ -32,7 +32,7 @@ pip install -r requirements-desktop.txt
 ## Uso con Python (no necesita la base de datos)
 
 ```bash
-git clone <URL-del-repositorio> && cd BoneScan-AI
+git clone https://github.com/alebaquero8/BoneScan-AI.git && cd BoneScan-AI
 python -m venv .venv
 .venv\Scripts\activate          # Windows   (Linux/Mac: source .venv/bin/activate)
 pip install -r requirements.txt  # ver requirements.txt para la version con GPU
