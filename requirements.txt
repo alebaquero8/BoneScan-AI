@@ -1,0 +1,13 @@
+# Python 3.10+ (probado en Windows 11 con Python 3.10.11)
+# GPU NVIDIA (opcional): instalar primero torch/torchvision con CUDA:
+#   pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cu126
+# Sin GPU funciona igual en CPU (mas lento): pip install -r requirements.txt
+torch==2.14.1
+torchvision==0.29.1
+ultralytics==8.4.211
+numpy==2.2.6
+opencv-python==5.0.0.93
+scikit-learn==1.7.2
+joblib==1.6.0
+pillow==12.3.0
+gradio==6.32.0

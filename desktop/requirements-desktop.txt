@@ -1,0 +1,7 @@
+# App de escritorio (sin PyTorch). Python 3.10+
+onnxruntime==1.23.2
+numpy==2.2.6
+opencv-python==5.0.0.93
+pillow==12.3.0
+pydicom==3.0.2
+pyinstaller==6.22.3   # solo para construir el .exe

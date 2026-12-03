@@ -1,0 +1,20 @@
+{
+  "train": {
+    "patients": 2273,
+    "images": 4546,
+    "boxes": 6982,
+    "empty": 2970
+  },
+  "val": {
+    "patients": 487,
+    "images": 974,
+    "boxes": 1195,
+    "empty": 648
+  },
+  "test": {
+    "patients": 487,
+    "images": 974,
+    "boxes": 1637,
+    "empty": 640
+  }
+}
